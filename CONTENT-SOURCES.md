@@ -6,7 +6,6 @@ Reviewed 13 September 2026. Professional statements are based on Rich's public m
 
 - [Current GitHub profile](https://github.com/rich-sykes).
 - [Latest README](https://github.com/rich-sykes/rich-sykes/blob/main/README.md), read directly through the GitHub API to avoid a stale web cache.
-- [Archived public CV, April 2026](https://github.com/rich-sykes/rich-sykes/blob/9671a0a5a82c03c9a166afaa621404b9e5161f13/curriculum-vitae/rich-sykes-cv.md).
 - [Profile identity artwork](https://github.com/rich-sykes/rich-sykes/blob/main/assets/profile-header-dark.svg), reference for navy and teal. The website uses its own typography and layout.
 
 The CV URL linked by the README on `main` returns 404. The current profile repository contains only the README and its artwork. The website now has its own curriculum vitae page, adapted from that archived source and the latest README, with the user’s supplied Microsoft credential links. No files were restored to the profile repository.
