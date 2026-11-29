@@ -15,6 +15,7 @@ The CV URL linked by the README on `main` returns 404. The current profile repos
 | Site statement | Supporting source / scope |
 | --- | --- |
 | Leads credit risk model platform delivery at Investec, working with Python, Azure, APIs and SDKs | Current README introduction; CV role |
+| Agent development in Microsoft Foundry and MCP server design with FastMCP | Rich described his Foundry and MCP work on 29 November 2026. His June CV names FastMCP. |
 | Model testing throughput: 2–3 → 8 runs/day | Current README delivery evidence; CV Impact Assessment System. This is **not** an 8× increase. No precise runtime, cost or benchmarking methodology is asserted. |
 | Removed infrastructure and workflow bottlenecks | Current README delivery evidence; CV impact assessment description. The case study does not invent a specific queue, scheduler or parallelisation implementation. |
 | Hierarchical Python SDK patterns used by 15+ modeller teams | Current README; CV Model Development Environment and SDK strategy |

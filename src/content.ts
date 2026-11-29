@@ -3,7 +3,7 @@ export const profile = {
   name: 'Rich Sykes',
   role: 'Quantitative developer & platform engineer',
   introduction:
-    'I build Python and Azure platforms for complex quantitative work in highly regulated environments. Clear interfaces, efficient execution and model controls that keep decisions traceable.',
+    'I build Python and Azure platforms for quantitative teams to run models and trace the results in regulated environments. I also develop agents in Microsoft Foundry and design Model Context Protocol (MCP) servers with FastMCP.',
   github: 'https://github.com/rich-sykes',
   linkedin: 'https://uk.linkedin.com/in/richsykes',
   cv: '/curriculum-vitae/',

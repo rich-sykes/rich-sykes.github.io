@@ -84,6 +84,11 @@ export const curriculumVitae = {
   ],
   skills: [
     {
+      area: 'AI engineering',
+      detail:
+        'Agent development in Microsoft Foundry and Model Context Protocol (MCP) server design with FastMCP.',
+    },
+    {
       area: 'Python & APIs',
       detail:
         'Python, FastAPI, Pydantic, SQLAlchemy, layered SDKs, typed contracts, package and version governance.',
